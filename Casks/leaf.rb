@@ -1,6 +1,6 @@
 cask "leaf" do
-  version "0.3.0"
-  sha256 "84d3267e37399a8aa083af24fa4e2a042bbc9769ec781c4bf445cbf61b648ff4"
+  version "0.4.0"
+  sha256 "3cee4ef269b6c2580af34f443ef56bce502d787f60d135ebf6f1ac9bc0fe42f3"
 
   url "https://github.com/robhurring/leaf/releases/download/v#{version}/leaf-#{version}-macos-universal.zip"
   name "leaf"
